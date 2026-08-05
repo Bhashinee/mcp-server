@@ -2,7 +2,8 @@ import ballerina/log;
 import ballerina/mcp;
 import ballerina/random;
 import ballerina/time;
-
+import ballerina/observe as _;
+import ballerinax/metrics.logs as _;
 type Weather record {|
     string location;
     decimal temperature;
